@@ -1,0 +1,8 @@
+Copyright (c) 2026 Flow Stack (Nadiv Anil). All rights reserved.
+
+This repository, including the viewer code (viewer.js, index.html), the product configuration and the original 3D designs, is published only so the demo can be viewed online. No permission is given to copy, modify, reuse, redistribute or sell any part of it, in whole or in part, without written permission.
+
+Exception: the 3D model file `models/shredder.glb` is adapted from the open-source Precious Plastic Shredder Pro design and is shared under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). That licence, not this one, applies to that file.
+three.js (loaded from a CDN) is © the three.js authors under the MIT licence.
+
+Want a viewer like this for your product? https://3d.flowstackautomations.com

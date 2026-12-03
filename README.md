@@ -12,3 +12,7 @@ The model file `models/shredder.glb` is shared under the same **CC BY-SA 4.0** l
 Not affiliated with or endorsed by Precious Plastic / One Army.
 
 Viewer code © Nadiv A. Built with three.js. Available for custom 3D product viewers on Upwork.
+
+
+---
+© 2026 Flow Stack (Nadiv Anil). All rights reserved. See [LICENSE](LICENSE).
