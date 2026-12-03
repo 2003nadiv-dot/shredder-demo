@@ -1,897 +1,903 @@
 {
-  "title": "Plastic Shredder",
-  "subtitle": "Built from CAD · interactive exploded view",
-  "package": "pro",
-  "model": "models/shredder.glb",
-  "units": "m",
-  "accent": "#e3a21a",
-  "scene": "showroom",
-  "autoSpin": false,
-  "explodeScale": 1.0,
-  "camera": {
-    "theta": 0.6,
-    "phi": 1.05
+ "title": "Plastic Shredder",
+ "subtitle": "Built from CAD · interactive exploded view",
+ "package": "pro",
+ "model": "models/shredder.glb",
+ "units": "m",
+ "accent": "#e3a21a",
+ "scene": "showroom",
+ "autoSpin": false,
+ "explodeScale": 1.0,
+ "camera": {
+  "theta": 0.6,
+  "phi": 1.05
+ },
+ "parts": [
+  {
+   "node": "Hopper",
+   "name": "Safety hopper",
+   "category": "Feed",
+   "explode": [
+    0,
+    0.72,
+    0
+   ],
+   "partNo": "SHRPRO-1300",
+   "description": "Sheet-steel hopper that guides plastic into the blades and keeps hands away from them.",
+   "shell": true
   },
-  "parts": [
-    {
-      "node": "Hopper",
-      "name": "Safety hopper",
-      "category": "Feed",
-      "explode": [
-        0,
-        0.72,
-        0
-      ],
-      "partNo": "SHRPRO-1300",
-      "description": "Sheet-steel hopper that guides plastic into the blades and keeps hands away from them.",
-      "shell": true
-    },
-    {
-      "node": "Hopper_Door",
-      "name": "Hopper door",
-      "category": "Feed",
-      "explode": [
-        0,
-        0.9,
-        0.3
-      ],
-      "partNo": "SHRPRO-1300.09",
-      "description": "Hinged door for loading plastic. The hinges sit on the left side."
-    },
-    {
-      "node": "Hopper_Window",
-      "name": "Inspection window",
-      "category": "Feed",
-      "explode": [
-        0.3,
-        0.72,
-        0
-      ],
-      "partNo": "SHRPRO-1300.11",
-      "description": "Clear window so you can watch the plastic being shredded without opening the hopper."
-    },
-    {
-      "node": "Cutting_Box",
-      "name": "Cutting box",
-      "category": "Shredding",
-      "explode": [
-        0,
-        0.5,
-        0
-      ],
-      "partNo": "SHRPRO-1110",
-      "description": "Bolted steel box that holds the cutter shafts, bearings and fixed blades. Takes the full shredding load.",
-      "shell": true
-    },
-    {
-      "node": "Fixed_Blades",
-      "name": "Fixed blades (51)",
-      "category": "Shredding",
-      "explode": [
-        0,
-        0.25,
-        -0.45
-      ],
-      "partNo": "SHRPRO-1100.01",
-      "description": "Stationary blades between the rotating discs. They strip the plastic off the cutters and push it through.",
-      "qty": 51
-    },
-    {
-      "node": "Cutter_Shaft_1",
-      "name": "Cutter shaft 1",
-      "category": "Shredding",
-      "explode": [
-        0,
-        0.0,
-        0.55
-      ],
-      "partNo": "SHRPRO-1120",
-      "description": "Hex shaft stacked with Hardox steel blades and spacers. Turns against shaft 2 to tear plastic into flakes."
-    },
-    {
-      "node": "Cutter_Shaft_2",
-      "name": "Cutter shaft 2 (drive)",
-      "category": "Shredding",
-      "explode": [
-        0,
-        0.0,
-        0.9
-      ],
-      "partNo": "SHRPRO-1130",
-      "description": "Driven shaft, connected to the motor through the coupling. Its gear drives shaft 1 in the opposite direction."
-    },
-    {
-      "node": "Sieve",
-      "name": "Sieve (10 mm)",
-      "category": "Shredding",
-      "explode": [
-        -0.7,
-        0.15,
-        0
-      ],
-      "partNo": "SHRPRO-1140",
-      "description": "Perforated screen under the blades. Flakes drop through once they are small enough; 7 mm and 14 mm screens are also available."
-    },
-    {
-      "node": "Collection_Bin",
-      "name": "Collection bin",
-      "category": "Shredding",
-      "explode": [
-        0,
-        0,
-        0.6
-      ],
-      "partNo": "ACC-BIN",
-      "description": "Bin under the sieve that catches the flakes. Accessory added for this demo (not part of the original CAD).",
-      "shell": true
-    },
-    {
-      "node": "Bearings",
-      "name": "Flange bearings",
-      "category": "Shredding",
-      "explode": [
-        0,
-        0.25,
-        -0.85
-      ],
-      "partNo": "SHRPRO-UCFL",
-      "description": "Six cast-iron flange bearings with spacers carry both cutter shafts.",
-      "qty": 6
-    },
-    {
-      "node": "Drive_Gears",
-      "name": "Drive gears",
-      "category": "Drive",
-      "explode": [
-        0,
-        0.25,
-        0.4
-      ],
-      "partNo": "SHRPRO-1100.03/04",
-      "description": "Hardened module-6 spur gears (18 and 20 teeth) that make the two shafts counter-rotate."
-    },
-    {
-      "node": "Gear_Cover",
-      "name": "Gear cover",
-      "category": "Drive",
-      "explode": [
-        0,
-        0.5,
-        0.45
-      ],
-      "partNo": "SHRPRO-1110.11",
-      "description": "Guard over the gears, with a small window to check them.",
-      "shell": true
-    },
-    {
-      "node": "Coupling",
-      "name": "Shaft coupling",
-      "category": "Drive",
-      "explode": [
-        0.15,
-        0.33,
-        0
-      ],
-      "partNo": "SHRPRO-01",
-      "description": "Flexible jaw coupling with taper-lock bushes. Connects the gearmotor to the cutter shaft and absorbs shocks."
-    },
-    {
-      "node": "Coupling_Guard",
-      "name": "Coupling guard",
-      "category": "Drive",
-      "explode": [
-        0.15,
-        0.68,
-        0
-      ],
-      "partNo": "SHRPRO-1000.01",
-      "description": "Bent steel cover over the spinning coupling.",
-      "shell": true
-    },
-    {
-      "node": "Gearbox",
-      "name": "Reduction gearbox",
-      "category": "Drive",
-      "explode": [
-        0.3,
-        0,
-        0
-      ],
-      "partNo": "SHRPRO-04-GB",
-      "description": "Right-angle reduction gearbox. Turns fast motor speed into the slow, high-torque rotation the cutters need.",
-      "shell": true
-    },
-    {
-      "node": "Motor",
-      "name": "Electric motor (2.2 kW)",
-      "category": "Drive",
-      "explode": [
-        0.3,
-        0.35,
-        0
-      ],
-      "partNo": "SHRPRO-04-M",
-      "description": "2.2 kW three-phase motor mounted on top of the gearbox.",
-      "shell": true
-    },
-    {
-      "node": "Motor_Mount",
-      "name": "Motor mounting plates",
-      "category": "Drive",
-      "explode": [
-        0,
-        0,
-        0
-      ],
-      "partNo": "SHRPRO-1000.04",
-      "description": "Four plates that bolt the gearmotor to the frame.",
-      "qty": 4
-    },
-    {
-      "node": "Control_Box",
-      "name": "Control box",
-      "category": "Electrics",
-      "explode": [
-        0,
-        0,
-        0.55
-      ],
-      "partNo": "SHRPRO-1420",
-      "description": "Electrics enclosure: main switch, contactors for forward/reverse, power supply, controller and display.",
-      "shell": true
-    },
-    {
-      "node": "Emergency_Stop",
-      "name": "Emergency stop",
-      "category": "Electrics",
-      "explode": [
-        0,
-        0,
-        0.35
-      ],
-      "partNo": "SHRPRO-E-STOP",
-      "description": "Red mushroom button that cuts power instantly."
-    },
-    {
-      "node": "Cover_Panels",
-      "name": "Frame top covers",
-      "category": "Frame",
-      "explode": [
-        0,
-        0,
-        0
-      ],
-      "partNo": "SHRPRO-1400.01-06",
-      "description": "Six plates that close the top of the frame around the cutting box."
-    },
-    {
-      "node": "Frame",
-      "name": "Machine frame",
-      "category": "Frame",
-      "explode": [
-        0,
-        0,
-        0
-      ],
-      "partNo": "SHRPRO-1410",
-      "description": "Welded steel frame. Everything else bolts onto it."
-    }
-  ],
-  "spin": [
-    {
-      "node": "Cutter_Shaft_1",
-      "axis": [
-        1,
-        0,
-        0
-      ],
-      "speed": -0.25
-    },
-    {
-      "node": "Cutter_Shaft_2",
-      "axis": [
-        1,
-        0,
-        0
-      ],
-      "speed": 0.25
-    },
-    {
-      "node": "Coupling",
-      "axis": [
-        1,
-        0,
-        0
-      ],
-      "speed": 0.25
-    }
-  ],
-  "paint": [
-    {
-      "label": "Hopper & covers",
-      "materials": [
-        "Paint"
-      ]
-    },
-    {
-      "label": "Frame",
-      "materials": [
-        "FramePaint"
-      ]
-    },
-    {
-      "label": "Motor",
-      "materials": [
-        "MotorPaint"
-      ]
-    }
-  ],
-  "editions": [
-    {
-      "label": "Graphite",
-      "materials": {
-        "Paint": {
-          "color": "#3a3f45",
-          "roughness": 0.5,
-          "metalness": 0.3
-        },
-        "MotorPaint": {
-          "color": "#2b2f34"
-        }
-      }
-    }
-  ],
-  "baseEditionName": "Safety Yellow",
-  "cutaway": {
-    "axis": "z",
-    "pos": 0.45
+  {
+   "node": "Hopper_Door",
+   "name": "Hopper door",
+   "category": "Feed",
+   "explode": [
+    0,
+    0.9,
+    0.3
+   ],
+   "partNo": "SHRPRO-1300.09",
+   "description": "Hinged door for loading plastic. The hinges sit on the left side."
   },
-  "guide": [
-    {
-      "title": "Meet the shredder",
-      "text": "An industrial plastic shredder: a 2.2 kW gearmotor turns two blade shafts that tear plastic into flakes. This viewer was built straight from the machine's STEP CAD files.",
-      "parts": [],
-      "view": "iso"
-    },
-    {
-      "title": "1. Remove the hopper",
-      "text": "Open the safety hopper: door, inspection window and the hopper itself.",
-      "parts": [
-        "Hopper",
-        "Hopper_Door",
-        "Hopper_Window"
-      ],
-      "focus": "Hopper",
-      "view": "iso"
-    },
-    {
-      "title": "2. Guards off",
-      "text": "Take off the gear cover and the coupling guard to reach the drive.",
-      "parts": [
-        "Gear_Cover",
-        "Coupling_Guard"
-      ],
-      "focus": "Coupling_Guard",
-      "view": "iso"
-    },
-    {
-      "title": "3. Disconnect the drive",
-      "text": "Undo the coupling and slide the gearmotor away from the cutting box.",
-      "parts": [
-        "Coupling",
-        "Gearbox",
-        "Motor"
-      ],
-      "focus": "Coupling",
-      "view": "iso"
-    },
-    {
-      "title": "4. Open the cutting box",
-      "text": "The box comes off the frame. Inside: the fixed blades and the bearings.",
-      "parts": [
-        "Cutting_Box",
-        "Fixed_Blades",
-        "Bearings"
-      ],
-      "focus": "Fixed_Blades",
-      "view": "iso"
-    },
-    {
-      "title": "5. The cutters",
-      "text": "Two counter-rotating shafts of Hardox blades, driven by a pair of hardened gears. Turn on Cutaway or X-ray to watch plastic flakes fall through the 10 mm sieve.",
-      "parts": [
-        "Cutter_Shaft_1",
-        "Cutter_Shaft_2",
-        "Drive_Gears",
-        "Sieve"
-      ],
-      "focus": "Cutter_Shaft_2",
-      "view": "iso"
-    },
-    {
-      "title": "6. Electrics",
-      "text": "The control box (switches, contactors, controller) and the emergency stop. Every part shows its CAD part number.",
-      "parts": [
-        "Control_Box",
-        "Emergency_Stop"
-      ],
-      "focus": "Control_Box",
-      "view": "iso"
-    }
-  ],
-  "specs": [
-    [
-      "Motor",
-      "2.2 kW three-phase gearmotor"
-    ],
-    [
-      "Cutting system",
-      "2 counter-rotating shafts, Hardox blades"
-    ],
-    [
-      "Sieve",
-      "10 mm (7 / 14 mm options)"
-    ],
-    [
-      "Safety",
-      "Hopper with door and window, emergency stop"
-    ],
-    [
-      "Source",
-      "Open-source STEP assembly, 531 CAD parts"
-    ]
-  ],
-  "compare": {
-    "person": true
+  {
+   "node": "Hopper_Window",
+   "name": "Inspection window",
+   "category": "Feed",
+   "explode": [
+    0.3,
+    0.72,
+    0
+   ],
+   "partNo": "SHRPRO-1300.11",
+   "description": "Clear window so you can watch the plastic being shredded without opening the hopper."
   },
-  "enquiry": {
-    "email": "spares@example.com",
-    "subject": "Shredder spare parts"
+  {
+   "node": "Cutting_Box",
+   "name": "Cutting box",
+   "category": "Shredding",
+   "explode": [
+    0,
+    0.5,
+    0
+   ],
+   "partNo": "SHRPRO-1110",
+   "description": "Bolted steel box that holds the cutter shafts, bearings and fixed blades. Takes the full shredding load.",
+   "shell": true
   },
-  "sources": [
-    {
-      "label": "CAD: Precious Plastic Shredder Pro (CC BY-SA 4.0)",
-      "url": "https://github.com/ONEARMY/precious-plastic-starterkit-shredder"
-    }
-  ],
-  "note": "3D model converted from the open-source Precious Plastic Shredder Pro CAD by Stichting One Army, licensed CC BY-SA 4.0. Modified for this demo (simplified meshes, colours). Not affiliated with or endorsed by Precious Plastic.",
-  "flow": {
-    "paths": [
-      [
-        [
-          -0.144,
-          0.3,
-          0.049
-        ],
-        [
-          -0.13,
-          0.15,
-          0.044
-        ],
-        [
-          -0.13,
-          0.06,
-          0.057
-        ],
-        [
-          -0.13,
-          0.0,
-          0.057
-        ],
-        [
-          -0.13,
-          -0.08,
-          0.049
-        ],
-        [
-          -0.117,
-          -0.3,
-          0.044
-        ],
-        [
-          -0.104,
-          -0.69,
-          0.044
-        ]
-      ],
-      [
-        [
-          -0.121,
-          0.3,
-          0.069
-        ],
-        [
-          -0.104,
-          0.15,
-          0.064
-        ],
-        [
-          -0.104,
-          0.06,
-          0.057
-        ],
-        [
-          -0.104,
-          0.0,
-          0.057
-        ],
-        [
-          -0.104,
-          -0.08,
-          0.069
-        ],
-        [
-          -0.094,
-          -0.3,
-          0.074
-        ],
-        [
-          -0.083,
-          -0.69,
-          0.083
-        ]
-      ],
-      [
-        [
-          -0.083,
-          0.3,
-          0.062
-        ],
-        [
-          -0.078,
-          0.15,
-          0.057
-        ],
-        [
-          -0.078,
-          0.06,
-          0.057
-        ],
-        [
-          -0.078,
-          0.0,
-          0.057
-        ],
-        [
-          -0.078,
-          -0.08,
-          0.062
-        ],
-        [
-          -0.07,
-          -0.3,
-          0.063
-        ],
-        [
-          -0.062,
-          -0.69,
-          0.069
-        ]
-      ],
-      [
-        [
-          -0.052,
-          0.3,
-          0.033
-        ],
-        [
-          -0.052,
-          0.15,
-          0.028
-        ],
-        [
-          -0.052,
-          0.06,
-          0.057
-        ],
-        [
-          -0.052,
-          0.0,
-          0.057
-        ],
-        [
-          -0.052,
-          -0.08,
-          0.033
-        ],
-        [
-          -0.047,
-          -0.3,
-          0.02
-        ],
-        [
-          -0.042,
-          -0.69,
-          0.012
-        ]
-      ],
-      [
-        [
-          -0.029,
-          0.3,
-          0.032
-        ],
-        [
-          -0.026,
-          0.15,
-          0.027
-        ],
-        [
-          -0.026,
-          0.06,
-          0.057
-        ],
-        [
-          -0.026,
-          0.0,
-          0.057
-        ],
-        [
-          -0.026,
-          -0.08,
-          0.032
-        ],
-        [
-          -0.023,
-          -0.3,
-          0.018
-        ],
-        [
-          -0.021,
-          -0.69,
-          0.009
-        ]
-      ],
-      [
-        [
-          -0.016,
-          0.3,
-          0.034
-        ],
-        [
-          0.0,
-          0.15,
-          0.029
-        ],
-        [
-          0.0,
-          0.06,
-          0.057
-        ],
-        [
-          0.0,
-          0.0,
-          0.057
-        ],
-        [
-          0.0,
-          -0.08,
-          0.034
-        ],
-        [
-          0.0,
-          -0.3,
-          0.021
-        ],
-        [
-          0.0,
-          -0.69,
-          0.013
-        ]
-      ],
-      [
-        [
-          0.039,
-          0.3,
-          0.055
-        ],
-        [
-          0.026,
-          0.15,
-          0.05
-        ],
-        [
-          0.026,
-          0.06,
-          0.057
-        ],
-        [
-          0.026,
-          0.0,
-          0.057
-        ],
-        [
-          0.026,
-          -0.08,
-          0.055
-        ],
-        [
-          0.023,
-          -0.3,
-          0.053
-        ],
-        [
-          0.021,
-          -0.69,
-          0.056
-        ]
-      ],
-      [
-        [
-          0.041,
-          0.3,
-          0.037
-        ],
-        [
-          0.052,
-          0.15,
-          0.032
-        ],
-        [
-          0.052,
-          0.06,
-          0.057
-        ],
-        [
-          0.052,
-          0.0,
-          0.057
-        ],
-        [
-          0.052,
-          -0.08,
-          0.037
-        ],
-        [
-          0.047,
-          -0.3,
-          0.026
-        ],
-        [
-          0.042,
-          -0.69,
-          0.02
-        ]
-      ],
-      [
-        [
-          0.096,
-          0.3,
-          0.068
-        ],
-        [
-          0.078,
-          0.15,
-          0.063
-        ],
-        [
-          0.078,
-          0.06,
-          0.057
-        ],
-        [
-          0.078,
-          0.0,
-          0.057
-        ],
-        [
-          0.078,
-          -0.08,
-          0.068
-        ],
-        [
-          0.07,
-          -0.3,
-          0.071
-        ],
-        [
-          0.062,
-          -0.69,
-          0.08
-        ]
-      ],
-      [
-        [
-          0.1,
-          0.3,
-          0.065
-        ],
-        [
-          0.104,
-          0.15,
-          0.06
-        ],
-        [
-          0.104,
-          0.06,
-          0.057
-        ],
-        [
-          0.104,
-          0.0,
-          0.057
-        ],
-        [
-          0.104,
-          -0.08,
-          0.065
-        ],
-        [
-          0.094,
-          -0.3,
-          0.067
-        ],
-        [
-          0.083,
-          -0.69,
-          0.074
-        ]
-      ],
-      [
-        [
-          0.112,
-          0.3,
-          0.089
-        ],
-        [
-          0.13,
-          0.15,
-          0.084
-        ],
-        [
-          0.13,
-          0.06,
-          0.057
-        ],
-        [
-          0.13,
-          0.0,
-          0.057
-        ],
-        [
-          0.13,
-          -0.08,
-          0.089
-        ],
-        [
-          0.117,
-          -0.3,
-          0.103
-        ],
-        [
-          0.104,
-          -0.69,
-          0.122
-        ]
-      ]
-    ],
-    "style": "flakes",
-    "colors": [
-      "#e9e9e4",
-      "#2f80ed",
-      "#e74c3c",
-      "#27ae60",
-      "#f2c94c",
-      "#2b2b2b"
-    ],
-    "size": 0.008,
-    "speed": 0.14,
-    "count": 32,
-    "spread": 0.035,
-    "splitAt": 0.42,
-    "sizeIn": 2.0,
-    "pile": {
-      "center": [
-        0,
-        -0.795,
-        0.065
-      ],
-      "radius": [
-        0.18,
-        0.18
-      ],
-      "height": 0.13,
-      "count": 900
-    }
+  {
+   "node": "Fixed_Blades",
+   "name": "Fixed blades (51)",
+   "category": "Shredding",
+   "explode": [
+    0,
+    0.25,
+    -0.45
+   ],
+   "partNo": "SHRPRO-1100.01",
+   "description": "Stationary blades between the rotating discs. They strip the plastic off the cutters and push it through.",
+   "qty": 51
+  },
+  {
+   "node": "Cutter_Shaft_1",
+   "name": "Cutter shaft 1",
+   "category": "Shredding",
+   "explode": [
+    0,
+    0.0,
+    0.55
+   ],
+   "partNo": "SHRPRO-1120",
+   "description": "Hex shaft stacked with Hardox steel blades and spacers. Turns against shaft 2 to tear plastic into flakes."
+  },
+  {
+   "node": "Cutter_Shaft_2",
+   "name": "Cutter shaft 2 (drive)",
+   "category": "Shredding",
+   "explode": [
+    0,
+    0.0,
+    0.9
+   ],
+   "partNo": "SHRPRO-1130",
+   "description": "Driven shaft, connected to the motor through the coupling. Its gear drives shaft 1 in the opposite direction."
+  },
+  {
+   "node": "Sieve",
+   "name": "Sieve (10 mm)",
+   "category": "Shredding",
+   "explode": [
+    -0.7,
+    0.15,
+    0
+   ],
+   "partNo": "SHRPRO-1140",
+   "description": "Perforated screen under the blades. Flakes drop through once they are small enough; 7 mm and 14 mm screens are also available."
+  },
+  {
+   "node": "Collection_Bin",
+   "name": "Collection bin",
+   "category": "Shredding",
+   "explode": [
+    0,
+    0,
+    0.6
+   ],
+   "partNo": "ACC-BIN",
+   "description": "Bin under the sieve that catches the flakes. Accessory added for this demo (not part of the original CAD).",
+   "shell": true
+  },
+  {
+   "node": "Bearings",
+   "name": "Flange bearings",
+   "category": "Shredding",
+   "explode": [
+    0,
+    0.25,
+    -0.85
+   ],
+   "partNo": "SHRPRO-UCFL",
+   "description": "Six cast-iron flange bearings with spacers carry both cutter shafts.",
+   "qty": 6
+  },
+  {
+   "node": "Drive_Gears",
+   "name": "Drive gears",
+   "category": "Drive",
+   "explode": [
+    0,
+    0.25,
+    0.4
+   ],
+   "partNo": "SHRPRO-1100.03/04",
+   "description": "Hardened module-6 spur gears (18 and 20 teeth) that make the two shafts counter-rotate."
+  },
+  {
+   "node": "Gear_Cover",
+   "name": "Gear cover",
+   "category": "Drive",
+   "explode": [
+    0,
+    0.5,
+    0.45
+   ],
+   "partNo": "SHRPRO-1110.11",
+   "description": "Guard over the gears, with a small window to check them.",
+   "shell": true
+  },
+  {
+   "node": "Coupling",
+   "name": "Shaft coupling",
+   "category": "Drive",
+   "explode": [
+    0.15,
+    0.33,
+    0
+   ],
+   "partNo": "SHRPRO-01",
+   "description": "Flexible jaw coupling with taper-lock bushes. Connects the gearmotor to the cutter shaft and absorbs shocks."
+  },
+  {
+   "node": "Coupling_Guard",
+   "name": "Coupling guard",
+   "category": "Drive",
+   "explode": [
+    0.15,
+    0.68,
+    0
+   ],
+   "partNo": "SHRPRO-1000.01",
+   "description": "Bent steel cover over the spinning coupling.",
+   "shell": true
+  },
+  {
+   "node": "Gearbox",
+   "name": "Reduction gearbox",
+   "category": "Drive",
+   "explode": [
+    0.3,
+    0,
+    0
+   ],
+   "partNo": "SHRPRO-04-GB",
+   "description": "Right-angle reduction gearbox. Turns fast motor speed into the slow, high-torque rotation the cutters need.",
+   "shell": true
+  },
+  {
+   "node": "Motor",
+   "name": "Electric motor (2.2 kW)",
+   "category": "Drive",
+   "explode": [
+    0.3,
+    0.35,
+    0
+   ],
+   "partNo": "SHRPRO-04-M",
+   "description": "2.2 kW three-phase motor mounted on top of the gearbox.",
+   "shell": true
+  },
+  {
+   "node": "Motor_Mount",
+   "name": "Motor mounting plates",
+   "category": "Drive",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "partNo": "SHRPRO-1000.04",
+   "description": "Four plates that bolt the gearmotor to the frame.",
+   "qty": 4
+  },
+  {
+   "node": "Control_Box",
+   "name": "Control box",
+   "category": "Electrics",
+   "explode": [
+    0,
+    0,
+    0.55
+   ],
+   "partNo": "SHRPRO-1420",
+   "description": "Electrics enclosure: main switch, contactors for forward/reverse, power supply, controller and display.",
+   "shell": true
+  },
+  {
+   "node": "Emergency_Stop",
+   "name": "Emergency stop",
+   "category": "Electrics",
+   "explode": [
+    0,
+    0,
+    0.35
+   ],
+   "partNo": "SHRPRO-E-STOP",
+   "description": "Red mushroom button that cuts power instantly."
+  },
+  {
+   "node": "Cover_Panels",
+   "name": "Frame top covers",
+   "category": "Frame",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "partNo": "SHRPRO-1400.01-06",
+   "description": "Six plates that close the top of the frame around the cutting box."
+  },
+  {
+   "node": "Frame",
+   "name": "Machine frame",
+   "category": "Frame",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "partNo": "SHRPRO-1410",
+   "description": "Welded steel frame. Everything else bolts onto it."
   }
+ ],
+ "spin": [
+  {
+   "node": "Cutter_Shaft_1",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "speed": -0.25
+  },
+  {
+   "node": "Cutter_Shaft_2",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "speed": 0.25
+  },
+  {
+   "node": "Coupling",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "speed": 0.25
+  }
+ ],
+ "paint": [
+  {
+   "label": "Hopper & covers",
+   "materials": [
+    "Paint"
+   ]
+  },
+  {
+   "label": "Frame",
+   "materials": [
+    "FramePaint"
+   ]
+  },
+  {
+   "label": "Motor",
+   "materials": [
+    "MotorPaint"
+   ]
+  }
+ ],
+ "editions": [
+  {
+   "label": "Graphite",
+   "materials": {
+    "Paint": {
+     "color": "#3a3f45",
+     "roughness": 0.5,
+     "metalness": 0.3
+    },
+    "MotorPaint": {
+     "color": "#2b2f34"
+    }
+   }
+  }
+ ],
+ "baseEditionName": "Safety Yellow",
+ "cutaway": {
+  "axis": "z",
+  "pos": 0.45
+ },
+ "guide": [
+  {
+   "title": "Meet the shredder",
+   "text": "An industrial plastic shredder: a 2.2 kW gearmotor turns two blade shafts that tear plastic into flakes. This viewer was built straight from the machine's STEP CAD files.",
+   "parts": [],
+   "view": "iso"
+  },
+  {
+   "title": "1. Remove the hopper",
+   "text": "Open the safety hopper: door, inspection window and the hopper itself.",
+   "parts": [
+    "Hopper",
+    "Hopper_Door",
+    "Hopper_Window"
+   ],
+   "focus": "Hopper",
+   "view": "iso"
+  },
+  {
+   "title": "2. Guards off",
+   "text": "Take off the gear cover and the coupling guard to reach the drive.",
+   "parts": [
+    "Gear_Cover",
+    "Coupling_Guard"
+   ],
+   "focus": "Coupling_Guard",
+   "view": "iso"
+  },
+  {
+   "title": "3. Disconnect the drive",
+   "text": "Undo the coupling and slide the gearmotor away from the cutting box.",
+   "parts": [
+    "Coupling",
+    "Gearbox",
+    "Motor"
+   ],
+   "focus": "Coupling",
+   "view": "iso"
+  },
+  {
+   "title": "4. Open the cutting box",
+   "text": "The box comes off the frame. Inside: the fixed blades and the bearings.",
+   "parts": [
+    "Cutting_Box",
+    "Fixed_Blades",
+    "Bearings"
+   ],
+   "focus": "Fixed_Blades",
+   "view": "iso"
+  },
+  {
+   "title": "5. The cutters",
+   "text": "Two counter-rotating shafts of Hardox blades, driven by a pair of hardened gears. Turn on Cutaway or X-ray to watch plastic flakes fall through the 10 mm sieve.",
+   "parts": [
+    "Cutter_Shaft_1",
+    "Cutter_Shaft_2",
+    "Drive_Gears",
+    "Sieve"
+   ],
+   "focus": "Cutter_Shaft_2",
+   "view": "iso"
+  },
+  {
+   "title": "6. Electrics",
+   "text": "The control box (switches, contactors, controller) and the emergency stop. Every part shows its CAD part number.",
+   "parts": [
+    "Control_Box",
+    "Emergency_Stop"
+   ],
+   "focus": "Control_Box",
+   "view": "iso"
+  }
+ ],
+ "specs": [
+  [
+   "Motor",
+   "2.2 kW three-phase gearmotor"
+  ],
+  [
+   "Cutting system",
+   "2 counter-rotating shafts, Hardox blades"
+  ],
+  [
+   "Sieve",
+   "10 mm (7 / 14 mm options)"
+  ],
+  [
+   "Safety",
+   "Hopper with door and window, emergency stop"
+  ],
+  [
+   "Source",
+   "Open-source STEP assembly, 531 CAD parts"
+  ]
+ ],
+ "compare": {
+  "person": true
+ },
+ "enquiry": {
+  "email": "spares@example.com",
+  "subject": "Shredder spare parts"
+ },
+ "sources": [
+  {
+   "label": "CAD: Precious Plastic Shredder Pro (CC BY-SA 4.0)",
+   "url": "https://github.com/ONEARMY/precious-plastic-starterkit-shredder"
+  }
+ ],
+ "note": "3D model converted from the open-source Precious Plastic Shredder Pro CAD by Stichting One Army, licensed CC BY-SA 4.0. Modified for this demo (simplified meshes, colours). Not affiliated with or endorsed by Precious Plastic.",
+ "flow": {
+  "paths": [
+   [
+    [
+     -0.144,
+     0.3,
+     0.049
+    ],
+    [
+     -0.13,
+     0.15,
+     0.044
+    ],
+    [
+     -0.13,
+     0.06,
+     0.057
+    ],
+    [
+     -0.13,
+     0.0,
+     0.057
+    ],
+    [
+     -0.13,
+     -0.08,
+     0.049
+    ],
+    [
+     -0.117,
+     -0.3,
+     0.044
+    ],
+    [
+     -0.104,
+     -0.69,
+     0.044
+    ]
+   ],
+   [
+    [
+     -0.121,
+     0.3,
+     0.069
+    ],
+    [
+     -0.104,
+     0.15,
+     0.064
+    ],
+    [
+     -0.104,
+     0.06,
+     0.057
+    ],
+    [
+     -0.104,
+     0.0,
+     0.057
+    ],
+    [
+     -0.104,
+     -0.08,
+     0.069
+    ],
+    [
+     -0.094,
+     -0.3,
+     0.074
+    ],
+    [
+     -0.083,
+     -0.69,
+     0.083
+    ]
+   ],
+   [
+    [
+     -0.083,
+     0.3,
+     0.062
+    ],
+    [
+     -0.078,
+     0.15,
+     0.057
+    ],
+    [
+     -0.078,
+     0.06,
+     0.057
+    ],
+    [
+     -0.078,
+     0.0,
+     0.057
+    ],
+    [
+     -0.078,
+     -0.08,
+     0.062
+    ],
+    [
+     -0.07,
+     -0.3,
+     0.063
+    ],
+    [
+     -0.062,
+     -0.69,
+     0.069
+    ]
+   ],
+   [
+    [
+     -0.052,
+     0.3,
+     0.033
+    ],
+    [
+     -0.052,
+     0.15,
+     0.028
+    ],
+    [
+     -0.052,
+     0.06,
+     0.057
+    ],
+    [
+     -0.052,
+     0.0,
+     0.057
+    ],
+    [
+     -0.052,
+     -0.08,
+     0.033
+    ],
+    [
+     -0.047,
+     -0.3,
+     0.02
+    ],
+    [
+     -0.042,
+     -0.69,
+     0.012
+    ]
+   ],
+   [
+    [
+     -0.029,
+     0.3,
+     0.032
+    ],
+    [
+     -0.026,
+     0.15,
+     0.027
+    ],
+    [
+     -0.026,
+     0.06,
+     0.057
+    ],
+    [
+     -0.026,
+     0.0,
+     0.057
+    ],
+    [
+     -0.026,
+     -0.08,
+     0.032
+    ],
+    [
+     -0.023,
+     -0.3,
+     0.018
+    ],
+    [
+     -0.021,
+     -0.69,
+     0.009
+    ]
+   ],
+   [
+    [
+     -0.016,
+     0.3,
+     0.034
+    ],
+    [
+     0.0,
+     0.15,
+     0.029
+    ],
+    [
+     0.0,
+     0.06,
+     0.057
+    ],
+    [
+     0.0,
+     0.0,
+     0.057
+    ],
+    [
+     0.0,
+     -0.08,
+     0.034
+    ],
+    [
+     0.0,
+     -0.3,
+     0.021
+    ],
+    [
+     0.0,
+     -0.69,
+     0.013
+    ]
+   ],
+   [
+    [
+     0.039,
+     0.3,
+     0.055
+    ],
+    [
+     0.026,
+     0.15,
+     0.05
+    ],
+    [
+     0.026,
+     0.06,
+     0.057
+    ],
+    [
+     0.026,
+     0.0,
+     0.057
+    ],
+    [
+     0.026,
+     -0.08,
+     0.055
+    ],
+    [
+     0.023,
+     -0.3,
+     0.053
+    ],
+    [
+     0.021,
+     -0.69,
+     0.056
+    ]
+   ],
+   [
+    [
+     0.041,
+     0.3,
+     0.037
+    ],
+    [
+     0.052,
+     0.15,
+     0.032
+    ],
+    [
+     0.052,
+     0.06,
+     0.057
+    ],
+    [
+     0.052,
+     0.0,
+     0.057
+    ],
+    [
+     0.052,
+     -0.08,
+     0.037
+    ],
+    [
+     0.047,
+     -0.3,
+     0.026
+    ],
+    [
+     0.042,
+     -0.69,
+     0.02
+    ]
+   ],
+   [
+    [
+     0.096,
+     0.3,
+     0.068
+    ],
+    [
+     0.078,
+     0.15,
+     0.063
+    ],
+    [
+     0.078,
+     0.06,
+     0.057
+    ],
+    [
+     0.078,
+     0.0,
+     0.057
+    ],
+    [
+     0.078,
+     -0.08,
+     0.068
+    ],
+    [
+     0.07,
+     -0.3,
+     0.071
+    ],
+    [
+     0.062,
+     -0.69,
+     0.08
+    ]
+   ],
+   [
+    [
+     0.1,
+     0.3,
+     0.065
+    ],
+    [
+     0.104,
+     0.15,
+     0.06
+    ],
+    [
+     0.104,
+     0.06,
+     0.057
+    ],
+    [
+     0.104,
+     0.0,
+     0.057
+    ],
+    [
+     0.104,
+     -0.08,
+     0.065
+    ],
+    [
+     0.094,
+     -0.3,
+     0.067
+    ],
+    [
+     0.083,
+     -0.69,
+     0.074
+    ]
+   ],
+   [
+    [
+     0.112,
+     0.3,
+     0.089
+    ],
+    [
+     0.13,
+     0.15,
+     0.084
+    ],
+    [
+     0.13,
+     0.06,
+     0.057
+    ],
+    [
+     0.13,
+     0.0,
+     0.057
+    ],
+    [
+     0.13,
+     -0.08,
+     0.089
+    ],
+    [
+     0.117,
+     -0.3,
+     0.103
+    ],
+    [
+     0.104,
+     -0.69,
+     0.122
+    ]
+   ]
+  ],
+  "style": "flakes",
+  "colors": [
+   "#e9e9e4",
+   "#2f80ed",
+   "#e74c3c",
+   "#27ae60",
+   "#f2c94c",
+   "#2b2b2b"
+  ],
+  "size": 0.008,
+  "speed": 0.14,
+  "count": 32,
+  "spread": 0.035,
+  "splitAt": 0.42,
+  "sizeIn": 2.0,
+  "pile": {
+   "center": [
+    0,
+    -0.795,
+    0.065
+   ],
+   "radius": [
+    0.18,
+    0.18
+   ],
+   "height": 0.13,
+   "count": 900
+  }
+ },
+ "features": {
+  "scenes": [
+   "showroom",
+   "blueprint"
+  ]
+ }
 }
