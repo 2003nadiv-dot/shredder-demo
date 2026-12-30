@@ -24,7 +24,9 @@
    ],
    "partNo": "SHRPRO-1300",
    "description": "Sheet-steel hopper that guides plastic into the blades and keeps hands away from them.",
-   "shell": true
+   "shell": true,
+   "words": "feed chute funnel guard inlet",
+   "sectionMetal": true
   },
   {
    "node": "Hopper_Door",
@@ -36,7 +38,9 @@
     0.3
    ],
    "partNo": "SHRPRO-1300.09",
-   "description": "Hinged door for loading plastic. The hinges sit on the left side."
+   "description": "Hinged door for loading plastic. The hinges sit on the left side.",
+   "words": "lid hatch hinge feed",
+   "sectionMetal": true
   },
   {
    "node": "Hopper_Window",
@@ -48,7 +52,8 @@
     0
    ],
    "partNo": "SHRPRO-1300.11",
-   "description": "Clear window so you can watch the plastic being shredded without opening the hopper."
+   "description": "Clear window so you can watch the plastic being shredded without opening the hopper.",
+   "words": "glass viewing panel polycarbonate"
   },
   {
    "node": "Cutting_Box",
@@ -61,7 +66,8 @@
    ],
    "partNo": "SHRPRO-1110",
    "description": "Bolted steel box that holds the cutter shafts, bearings and fixed blades. Takes the full shredding load.",
-   "shell": true
+   "shell": true,
+   "words": "housing chamber body cutter box"
   },
   {
    "node": "Fixed_Blades",
@@ -74,7 +80,15 @@
    ],
    "partNo": "SHRPRO-1100.01",
    "description": "Stationary blades between the rotating discs. They strip the plastic off the cutters and push it through.",
-   "qty": 51
+   "qty": 51,
+   "words": "stationary knives counter blade scraper comb",
+   "sold": "each",
+   "details": [
+    [
+     "Thickness",
+     "47 of 6 mm, 4 of 4 mm"
+    ]
+   ]
   },
   {
    "node": "Cutter_Shaft_1",
@@ -86,7 +100,15 @@
     0.55
    ],
    "partNo": "SHRPRO-1120",
-   "description": "Hex shaft stacked with Hardox steel blades and spacers. Turns against shaft 2 to tear plastic into flakes."
+   "description": "Hex shaft stacked with Hardox steel blades and spacers. Turns against shaft 2 to tear plastic into flakes.",
+   "words": "rotor knives blades cutters discs jam",
+   "noCut": "z",
+   "details": [
+    [
+     "Blades",
+     "24, 6 teeth each"
+    ]
+   ]
   },
   {
    "node": "Cutter_Shaft_2",
@@ -98,7 +120,15 @@
     0.9
    ],
    "partNo": "SHRPRO-1130",
-   "description": "Driven shaft, connected to the motor through the coupling. Its gear drives shaft 1 in the opposite direction."
+   "description": "Driven shaft, connected to the motor through the coupling. Its gear drives shaft 1 in the opposite direction.",
+   "words": "rotor knives blades cutters discs jam drive",
+   "noCut": "z",
+   "details": [
+    [
+     "Blades",
+     "23, 13 teeth each"
+    ]
+   ]
   },
   {
    "node": "Sieve",
@@ -110,7 +140,14 @@
     0
    ],
    "partNo": "SHRPRO-1140",
-   "description": "Perforated screen under the blades. Flakes drop through once they are small enough; 7 mm and 14 mm screens are also available."
+   "description": "Perforated screen under the blades. Flakes drop through once they are small enough; 7 mm and 14 mm screens are also available.",
+   "words": "screen mesh grate filter flake size",
+   "details": [
+    [
+     "Holes",
+     "10 mm"
+    ]
+   ]
   },
   {
    "node": "Collection_Bin",
@@ -123,7 +160,8 @@
    ],
    "partNo": "ACC-BIN",
    "description": "Bin under the sieve that catches the flakes. Accessory added for this demo (not part of the original CAD).",
-   "shell": true
+   "shell": true,
+   "words": "tray container bucket output"
   },
   {
    "node": "Bearings",
@@ -136,7 +174,16 @@
    ],
    "partNo": "SHRPRO-UCFL",
    "description": "Six cast-iron flange bearings with spacers carry both cutter shafts.",
-   "qty": 6
+   "qty": 6,
+   "words": "ucfl 209 pillow block flange unit roller",
+   "noCut": "z",
+   "sold": "each",
+   "details": [
+    [
+     "Type",
+     "UCFL 209, 45 mm bore"
+    ]
+   ]
   },
   {
    "node": "Drive_Gears",
@@ -148,7 +195,15 @@
     0.4
    ],
    "partNo": "SHRPRO-1100.03/04",
-   "description": "Hardened module-6 spur gears (18 and 20 teeth) that make the two shafts counter-rotate."
+   "description": "Hardened module-6 spur gears (18 and 20 teeth) that make the two shafts counter-rotate.",
+   "words": "spur gear pinion teeth cog",
+   "noCut": "z",
+   "details": [
+    [
+     "Teeth",
+     "18 and 20, module 6"
+    ]
+   ]
   },
   {
    "node": "Gear_Cover",
@@ -161,7 +216,9 @@
    ],
    "partNo": "SHRPRO-1110.11",
    "description": "Guard over the gears, with a small window to check them.",
-   "shell": true
+   "shell": true,
+   "words": "guard lid gear window",
+   "sectionMetal": true
   },
   {
    "node": "Coupling",
@@ -173,7 +230,15 @@
     0
    ],
    "partNo": "SHRPRO-01",
-   "description": "Flexible jaw coupling with taper-lock bushes. Connects the gearmotor to the cutter shaft and absorbs shocks."
+   "description": "Flexible jaw coupling with taper-lock bushes. Connects the gearmotor to the cutter shaft and absorbs shocks.",
+   "words": "hrc jaw taper lock spider hub",
+   "noCut": "z",
+   "details": [
+    [
+     "Size",
+     "HRC 230, bushes 3020"
+    ]
+   ]
   },
   {
    "node": "Coupling_Guard",
@@ -186,7 +251,9 @@
    ],
    "partNo": "SHRPRO-1000.01",
    "description": "Bent steel cover over the spinning coupling.",
-   "shell": true
+   "shell": true,
+   "words": "cover shield safety",
+   "sectionMetal": true
   },
   {
    "node": "Gearbox",
@@ -199,7 +266,10 @@
    ],
    "partNo": "SHRPRO-04-GB",
    "description": "Right-angle reduction gearbox. Turns fast motor speed into the slow, high-torque rotation the cutters need.",
-   "shell": true
+   "shell": true,
+   "words": "reducer gear unit speed reduction",
+   "noCut": "z",
+   "sectionCap": false
   },
   {
    "node": "Motor",
@@ -212,7 +282,10 @@
    ],
    "partNo": "SHRPRO-04-M",
    "description": "2.2 kW three-phase motor mounted on top of the gearbox.",
-   "shell": true
+   "shell": true,
+   "words": "electric drive three-phase",
+   "noCut": "z",
+   "sectionCap": false
   },
   {
    "node": "Motor_Mount",
@@ -225,7 +298,9 @@
    ],
    "partNo": "SHRPRO-1000.04",
    "description": "Four plates that bolt the gearmotor to the frame.",
-   "qty": 4
+   "qty": 4,
+   "words": "bracket spacer feet",
+   "sectionMetal": true
   },
   {
    "node": "Control_Box",
@@ -238,7 +313,16 @@
    ],
    "partNo": "SHRPRO-1420",
    "description": "Electrics enclosure: main switch, contactors for forward/reverse, power supply, controller and display.",
-   "shell": true
+   "shell": true,
+   "words": "electrical cabinet panel switch contactor display wiring",
+   "wholeMaterials": {
+    "axis": "z",
+    "names": [
+     "Terminal",
+     "SheetSteel"
+    ]
+   },
+   "sectionMetal": true
   },
   {
    "node": "Emergency_Stop",
@@ -250,7 +334,9 @@
     0.35
    ],
    "partNo": "SHRPRO-E-STOP",
-   "description": "Red mushroom button that cuts power instantly."
+   "description": "Red mushroom button that cuts power instantly.",
+   "words": "e-stop red button mushroom safety",
+   "sectionCap": false
   },
   {
    "node": "Cover_Panels",
@@ -262,7 +348,9 @@
     0
    ],
    "partNo": "SHRPRO-1400.01-06",
-   "description": "Six plates that close the top of the frame around the cutting box."
+   "description": "Six plates that close the top of the frame around the cutting box.",
+   "words": "sheet plates table top",
+   "sectionMetal": true
   },
   {
    "node": "Frame",
@@ -274,19 +362,12 @@
     0
    ],
    "partNo": "SHRPRO-1410",
-   "description": "Welded steel frame. Everything else bolts onto it."
+   "description": "Welded steel frame. Everything else bolts onto it.",
+   "words": "stand legs base table",
+   "sectionMetal": true
   }
  ],
  "spin": [
-  {
-   "node": "Cutter_Shaft_1",
-   "axis": [
-    1,
-    0,
-    0
-   ],
-   "speed": -0.25
-  },
   {
    "node": "Cutter_Shaft_2",
    "axis": [
@@ -294,7 +375,26 @@
     0,
     0
    ],
-   "speed": 0.25
+   "speed": 0.25,
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "node": "Gear_18",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "speed": 0.25,
+   "pivot": [
+    0.268,
+    0,
+    0
+   ]
   },
   {
    "node": "Coupling",
@@ -303,7 +403,68 @@
     0,
     0
    ],
-   "speed": 0.25
+   "speed": 0.25,
+   "pivot": [
+    0.475,
+    0,
+    0
+   ]
+  },
+  {
+   "node": "Gearbox_Shaft",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "speed": 0.25,
+   "pivot": [
+    0.62,
+    0,
+    0
+   ]
+  },
+  {
+   "node": "Cutter_Shaft_1",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "speed": -0.225,
+   "pivot": [
+    0,
+    0,
+    0.114
+   ]
+  },
+  {
+   "node": "Gear_20",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "speed": -0.225,
+   "pivot": [
+    0.268,
+    0,
+    0.114
+   ]
+  },
+  {
+   "node": "Motor_Fan",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "speed": 2.5,
+   "pivot": [
+    0.668,
+    0.48,
+    0.012
+   ]
   }
  ],
  "paint": [
@@ -344,7 +505,8 @@
  "baseEditionName": "Safety Yellow",
  "cutaway": {
   "axis": "z",
-  "pos": 0.45
+  "pos": 0.592,
+  "otherPos": 0.343
  },
  "guide": [
   {
@@ -354,50 +516,46 @@
    "view": "iso"
   },
   {
-   "title": "1. Remove the hopper",
-   "text": "Open the safety hopper: door, inspection window and the hopper itself.",
+   "title": "Remove the hopper",
+   "text": "Switch off and lock out the power first. Then take off the door, the inspection window and the hopper itself.",
    "parts": [
     "Hopper",
     "Hopper_Door",
     "Hopper_Window"
    ],
-   "focus": "Hopper",
-   "view": "iso"
+   "focus": "Hopper"
   },
   {
-   "title": "2. Guards off",
+   "title": "Guards off",
    "text": "Take off the gear cover and the coupling guard to reach the drive.",
    "parts": [
     "Gear_Cover",
     "Coupling_Guard"
    ],
-   "focus": "Coupling_Guard",
-   "view": "iso"
+   "focus": "Coupling_Guard"
   },
   {
-   "title": "3. Disconnect the drive",
+   "title": "Disconnect the drive",
    "text": "Undo the coupling and slide the gearmotor away from the cutting box.",
    "parts": [
     "Coupling",
     "Gearbox",
     "Motor"
    ],
-   "focus": "Coupling",
-   "view": "iso"
+   "focus": "Coupling"
   },
   {
-   "title": "4. Open the cutting box",
+   "title": "Open the cutting box",
    "text": "The box comes off the frame. Inside: the fixed blades and the bearings.",
    "parts": [
     "Cutting_Box",
     "Fixed_Blades",
     "Bearings"
    ],
-   "focus": "Fixed_Blades",
-   "view": "iso"
+   "focus": "Fixed_Blades"
   },
   {
-   "title": "5. The cutters",
+   "title": "The cutters",
    "text": "Two counter-rotating shafts of Hardox blades, driven by a pair of hardened gears. Turn on Cutaway or X-ray to watch plastic flakes fall through the 10 mm sieve.",
    "parts": [
     "Cutter_Shaft_1",
@@ -405,18 +563,16 @@
     "Drive_Gears",
     "Sieve"
    ],
-   "focus": "Cutter_Shaft_2",
-   "view": "iso"
+   "focus": "Cutter_Shaft_2"
   },
   {
-   "title": "6. Electrics",
+   "title": "Electrics",
    "text": "The control box (switches, contactors, controller) and the emergency stop. Every part shows its CAD part number.",
    "parts": [
     "Control_Box",
     "Emergency_Stop"
    ],
-   "focus": "Control_Box",
-   "view": "iso"
+   "focus": "Control_Box"
   }
  ],
  "specs": [
@@ -445,8 +601,9 @@
   "person": true
  },
  "enquiry": {
-  "email": "spares@example.com",
-  "subject": "Shredder spare parts"
+  "email": "nadiv@flowstackautomations.com",
+  "subject": "Spare parts enquiry: Plastic Shredder",
+  "orderRef": "Shredder"
  },
  "sources": [
   {
@@ -878,7 +1035,7 @@
   "speed": 0.14,
   "count": 32,
   "spread": 0.035,
-  "splitAt": 0.42,
+  "splitAt": 0.35,
   "sizeIn": 2.0,
   "pile": {
    "center": [
